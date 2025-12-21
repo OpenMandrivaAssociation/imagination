@@ -7,6 +7,11 @@ License:	GPLv2+
 URL:		https://imagination.sourceforge.net/
 Source:		http://downloads.sourceforge.net/%{name}/%{name}-%{version}.tar.gz
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(cairo) >= 1.6
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(gthread-2.0)
