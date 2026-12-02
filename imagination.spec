@@ -1,7 +1,7 @@
 Summary:	Simple DVD slide show maker
 Name:		imagination
 Version:	3.6
-Release:	1
+Release:	2
 Group:		Video/Editors
 License:	GPLv2+
 URL:		https://imagination.sourceforge.net/
